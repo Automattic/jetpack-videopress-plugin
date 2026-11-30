@@ -9,6 +9,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 This is an alpha version! The changes listed here are not final.
 
 ### Changed
+- Dashboard: Switch between My Jetpack and the VideoPress dashboard without a page load.
 - Update dependencies.
 - Update package dependencies.
 - Video block: Explain why a video preview failed to load and make "Choose another video" return to the upload screen.
