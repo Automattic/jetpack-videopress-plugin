@@ -11,8 +11,8 @@
 		"automattic/jetpack-config": "^4.0.1",
 		"automattic/jetpack-connection": "^9.19.0",
 		"automattic/jetpack-my-jetpack": "^6.20.1-alpha",
-		"automattic/jetpack-sync": "^5.7.1-alpha",
-		"automattic/jetpack-videopress": "^0.65.0-alpha",
+		"automattic/jetpack-sync": "^5.7.1",
+		"automattic/jetpack-videopress": "^0.65.0",
 		"automattic/jetpack-status": "^7.1.2"
 	},
 	"autoload": {
@@ -41,6 +41,6 @@
 			"automattic/jetpack-autoloader": true,
 			"automattic/jetpack-composer-plugin": true
 		},
-		"autoloader-suffix": "c4802e05bbcf59fd3b6350e8d3e5482c_videopressⓥ3_9"
+		"autoloader-suffix": "c4802e05bbcf59fd3b6350e8d3e5482c_videopressⓥ4_0_alpha"
 	}
 }

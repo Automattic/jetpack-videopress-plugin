@@ -4,6 +4,13 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## 4.0-alpha - unreleased
+
+This is an alpha version! The changes listed here are not final.
+
+### Changed
+- Update dependencies.
+
 ## 3.9 - 2026-11-30
 ### Added
 - Add a Playlists tab to the dashboard to create, edit, publish and delete your video playlists. [#54504]
