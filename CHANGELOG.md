@@ -14,6 +14,9 @@ This is an alpha version! The changes listed here are not final.
 - Update package dependencies.
 - Video block: Explain why a video preview failed to load and make "Choose another video" return to the upload screen.
 
+### Fixed
+- My Jetpack: Fix oversized text and buttons in notices.
+
 ## 3.9 - 2026-11-30
 ### Added
 - Add a Playlists tab to the dashboard to create, edit, publish and delete your video playlists. [#54504]
