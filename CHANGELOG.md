@@ -18,6 +18,8 @@ This is an alpha version! The changes listed here are not final.
 - Connection: Keep the site's https URLs when they are reported to WordPress.com during command-line cron or WP-CLI runs.
 - Connection: Say a firewall or security plugin may be blocking the connect request when it answers with its own page, instead of suggesting to deactivate plugins.
 - My Jetpack: Fix oversized text and buttons in notices.
+- Safe Mode: Check again whether the site still needs Safe Mode when an admin reopens it from the admin bar, and don't treat a later Safe Mode as already confirmed after an earlier one ended.
+- Safe Mode: Don't end Safe Mode during a WP-CLI run that can't tell the site's address, on sites that build their address from the requested host name.
 
 ## 3.9 - 2026-11-30
 ### Added
