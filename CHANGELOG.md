@@ -23,6 +23,7 @@ This is an alpha version! The changes listed here are not final.
 - Connection: Say a firewall or security plugin may be blocking the connect request when it answers with its own page, instead of suggesting to deactivate plugins.
 - My Jetpack: Fix oversized text and buttons in notices.
 - My Jetpack: Give each purchase page a heading for screen readers.
+- My Jetpack: Give the connection screen a heading for screen readers.
 - My Jetpack: Keep the purchase buttons in line on the VideoPress upgrade page when prices cannot be loaded.
 - My Jetpack: Turn VideoPress off from its switch while the Jetpack plugin is also active.
 - Pricing table: Line up the last feature row's name with its values.
