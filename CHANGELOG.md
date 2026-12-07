@@ -14,6 +14,7 @@ This is an alpha version! The changes listed here are not final.
 ### Changed
 - Connection: Offer to transfer ownership when deleting the connection owner from the Users screen.
 - Dashboard: Switch between My Jetpack and the VideoPress dashboard without a page load.
+- My Jetpack: When deactivating features in bulk, name the plugins that were deactivated with them.
 - Update dependencies.
 - Update package dependencies.
 - Video block: Explain why a video preview failed to load and make "Choose another video" return to the upload screen.
