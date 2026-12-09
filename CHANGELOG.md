@@ -36,6 +36,7 @@ This is an alpha version! The changes listed here are not final.
 - My Jetpack: Keep the purchase buttons in line on the VideoPress upgrade page when prices cannot be loaded.
 - My Jetpack: Turn VideoPress off from its switch while the Jetpack plugin is also active.
 - Newsletter emails: Show a link to the post instead of a video's poster or thumbnail for a Video block whose video is private, rated 17+ or no longer served.
+- Overview: Fix a chart crash when its data changes while a tooltip is open.
 - Playlist: Only load VideoPress player addresses into the playlist player.
 - Playlists: Leave playlists from password-protected, subscriber-only and paywalled posts out of the site playlist list, while keeping them in the dashboard for their editors.
 - Pricing table: Line up the last feature row's name with its values.
