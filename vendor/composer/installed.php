@@ -182,9 +182,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-my-jetpack' => array(
-            'pretty_version' => '6.23.3',
-            'version' => '6.23.3.0',
-            'reference' => '6789d8a3f8db8cb3eb0eed99f2d228e02427402e',
+            'pretty_version' => '6.23.4-alpha.1796980332',
+            'version' => '6.23.4.0-alpha1796980332',
+            'reference' => '41614d1b7dc639910d4c30b02f3f107014167859',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-my-jetpack',
             'aliases' => array(),
@@ -274,7 +274,7 @@
         'automattic/jetpack-videopress' => array(
             'pretty_version' => '0.67.1-alpha.1796933918',
             'version' => '0.67.1.0-alpha1796933918',
-            'reference' => 'ce15f587274826f5aaf0eb4f09d3ac0edeaaed2b',
+            'reference' => '52560f97e0cce44775fba1d60858ca1d8ac3a15e',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-videopress',
             'aliases' => array(),
