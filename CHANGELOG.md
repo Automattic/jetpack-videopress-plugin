@@ -9,6 +9,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 This is an alpha version! The changes listed here are not final.
 
 ### Changed
+- Connection: Let any connected administrator transfer connection ownership, not only the current owner.
 - Update dependencies.
 
 ## 4.0 - 2026-12-10
