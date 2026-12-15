@@ -13,6 +13,9 @@ This is an alpha version! The changes listed here are not final.
 - Update dependencies.
 - Update package dependencies.
 
+### Fixed
+- My Jetpack: Keep the "Popular upgrade" label white when other styles change paragraph colors.
+
 ## 4.0 - 2026-12-10
 ### Added
 - Connection: Tell administrators when the connection owner is no longer an administrator, and let them take over the connection where the site allows it. [#55726]
