@@ -10,6 +10,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Changed
 - Connection: Let any connected administrator transfer connection ownership, not only the current owner.
+- My Jetpack: Compare free and paid Social features alongside Jetpack Pro when available.
 - Readme: the free plan has 5 videos and 1 GB.
 - Update dependencies.
 - Update package dependencies.
