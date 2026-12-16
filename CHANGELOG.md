@@ -9,6 +9,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 This is an alpha version! The changes listed here are not final.
 
 ### Changed
+- Admin menu: Draw a smaller Jetpack menu icon on WordPress 7.2 and later, so it sits better beside the new line icons, and center it vertically in the folded and mobile menus.
 - Connection: Let any connected administrator transfer connection ownership, not only the current owner.
 - My Jetpack: Compare free and paid Social features alongside Jetpack Pro when available.
 - Readme: the free plan has 5 videos and 1 GB.
