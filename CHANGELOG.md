@@ -22,6 +22,7 @@ This is an alpha version! The changes listed here are not final.
 ### Fixed
 - My Jetpack: Keep the "Popular upgrade" label white when other styles change paragraph colors.
 - My Jetpack: Show an error with a Reload button when the Overview can't load the site's features.
+- My Jetpack: Show consistent discount percentages and billing periods when comparing upgrade offers.
 - Save a video's rating on the site when its details had no rating before.
 
 ## 4.0 - 2026-12-10
