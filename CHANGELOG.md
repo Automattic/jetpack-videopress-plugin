@@ -8,6 +8,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 This is an alpha version! The changes listed here are not final.
 
+### Added
+- Add abilities that let AI agents read and update videos, set posters, and read and change the VideoPress settings.
+
 ### Changed
 - Admin menu: Draw a smaller Jetpack menu icon on WordPress 7.2 and later, so it sits better beside the new line icons, and center it vertically in the folded and mobile menus.
 - Connection: Let any connected administrator transfer connection ownership, not only the current owner.
@@ -19,6 +22,7 @@ This is an alpha version! The changes listed here are not final.
 ### Fixed
 - My Jetpack: Keep the "Popular upgrade" label white when other styles change paragraph colors.
 - My Jetpack: Show an error with a Reload button when the Overview can't load the site's features.
+- Save a video's rating on the site when its details had no rating before.
 
 ## 4.0 - 2026-12-10
 ### Added
