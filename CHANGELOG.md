@@ -11,6 +11,9 @@ This is an alpha version! The changes listed here are not final.
 ### Changed
 - Connection: When the connection owner is no longer an administrator, hand the connection to another connected administrator where the site allows it.
 
+### Fixed
+- Stop the onboarding modal from reopening in new browsers after it is dismissed.
+
 ## 4.1 - 2026-12-18
 ### Added
 - Add abilities that let AI agents read and update videos, set posters, and read and change the VideoPress settings. [#56243]
