@@ -9,6 +9,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 This is an alpha version! The changes listed here are not final.
 
 ### Changed
+- Connection: Show the site as disconnected on the Connectors card as soon as disconnecting it succeeds.
 - Connection: When the connection owner is no longer an administrator, hand the connection to another connected administrator where the site allows it.
 
 ### Fixed
