@@ -16,6 +16,7 @@ This is an alpha version! The changes listed here are not final.
 - Connection: Show the site as disconnected on the Connectors card as soon as disconnecting it succeeds.
 - Connection: When the connection owner is no longer an administrator, hand the connection to another connected administrator where the site allows it.
 - My Jetpack: Show what your plan includes in a feature's details on the Features tab, instead of free and paid tiers, when you already pay for it.
+- Update package dependencies.
 
 ### Fixed
 - Stop the onboarding modal from reopening in new browsers after it is dismissed.
