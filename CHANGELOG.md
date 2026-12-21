@@ -19,6 +19,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - Stop the onboarding modal from reopening in new browsers after it is dismissed.
+- Sync: Stop the plugin and theme file editors from emptying a file when WordPress reverts a rejected edit.
 
 ## 4.1 - 2026-12-18
 ### Added
