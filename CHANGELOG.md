@@ -22,6 +22,7 @@ This is an alpha version! The changes listed here are not final.
 - Update package dependencies.
 
 ### Fixed
+- Dashboards: Stop pages from flashing and zooming in when opened from another admin page.
 - Stop the onboarding modal from reopening in new browsers after it is dismissed.
 - Sync: Stop the plugin and theme file editors from emptying a file when WordPress reverts a rejected edit.
 
