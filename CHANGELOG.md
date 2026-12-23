@@ -9,6 +9,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 This is an alpha version! The changes listed here are not final.
 
 ### Added
+- Add an ability that lets AI agents delete a video, and let them find the posts that embed it first.
 - Connection: Warn when the site cannot verify WordPress.com's SSL certificate, and stop recommending a reconnect that cannot fix a failed request.
 
 ### Changed
